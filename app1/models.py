@@ -1,0 +1,6 @@
+from django.db import models
+
+class school(models.Model):
+    sch_rid = models.IntegerField(null=True)
+    sch_name = models.CharField(max_length=20)
+
